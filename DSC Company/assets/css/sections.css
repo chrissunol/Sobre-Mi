@@ -1,0 +1,187 @@
+/* Servicios, sobre mí, contacto y pie de página */
+
+.services-section {
+  background:#ede9f1;
+  border-block:1px solid #dfd8e7;
+}
+
+.services-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  border:1px solid #d9d0e3;
+  border-radius:15px;
+  overflow:hidden;
+  background:#f9f6fb;
+}
+
+.services-grid article {
+  padding:27px 24px;
+  border-left:1px solid #ded6e6;
+}
+
+.services-grid article:first-child {
+  border-left:none;
+}
+
+.service-icon {
+  display:grid;
+  place-items:center;
+  border:1px solid #d9c9ee;
+  background:#ede5f9;
+  color:var(--deep);
+  border-radius:11px;
+  width:44px;
+  height:44px;
+  font-size:22px;
+  line-height:1;
+  font-weight:750;
+  margin-bottom:18px;
+}
+
+.services-grid h3 {
+  margin:0 0 8px;
+  font-size:19px;
+  line-height:1.2;
+  letter-spacing:-.6px;
+}
+
+.services-grid p {
+  margin:0;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.about {
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:90px;
+  align-items:center;
+}
+
+.about-copy p:not(.eyebrow) {
+  font-size:16px;
+  color:var(--muted);
+  margin:17px 0;
+}
+
+.about-copy .text-link {
+  margin-top:7px;
+}
+
+.contact {
+  background:#211a30;
+  color:#f9f5fb;
+  border-radius:21px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:42px;
+  padding:55px 60px;
+  position:relative;
+  overflow:hidden;
+  isolation:isolate;
+}
+
+.contact:before {
+  content:"";
+  position:absolute;
+  width:55%;
+  height:160%;
+  right:-20%;
+  top:-40%;
+  background:radial-gradient(ellipse,#754aba64,transparent 70%);
+  z-index:-1;
+}
+
+.contact .eyebrow {
+  color:#e8b969;
+}
+
+.contact h2 {
+  font-size:clamp(35px,4.4vw,57px);
+}
+
+.contact p:not(.eyebrow) {
+  margin:16px 0 0;
+  color:#d1c9dc;
+  max-width:520px;
+}
+
+.contact-actions {
+  display:grid;
+  gap:12px;
+  min-width:245px;
+}
+
+.button-gold {
+  background:#e8b969;
+  color:#2c2430;
+}
+
+.button-gold:hover {
+  background:#f5d39a;
+}
+
+.button-contact-outline {
+  border-color:#71627d;
+  color:#f6eefb;
+}
+
+.button-contact-outline:hover {
+  background:#3d3250;
+}
+
+.footer {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  padding-block:33px;
+}
+
+.footer>p {
+  color:var(--muted);
+  font-size:13px;
+}
+
+.footer .text-link {
+  margin-top:0;
+}
+
+/* Tarjeta de presentación */
+.presentation-card {
+  margin: 0;
+  min-width: 0;
+}
+
+.presentation-card > a {
+  display: block;
+  overflow: hidden;
+  border: 1px solid #26242b;
+  border-radius: 16px;
+  background: #1a1919;
+  box-shadow: 0 18px 40px #211c2c20;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.presentation-card > a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 23px 48px #211c2c2c;
+}
+
+.presentation-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.presentation-card figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.presentation-card figcaption a:hover {
+  color: var(--purple);
+}
