@@ -1,325 +1,194 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Compañía Informática - Soluciones de Automatización con IA</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="icon" type="image/x-icon" href="5003581855999134543.jpg">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christian Suñol — Desarrollador Backend e IA | FourBox</title>
+  <meta name="description" content="Portafolio de Christian Suñol, desarrollador de FourBox. Desarrollo web, aplicaciones móviles, sistemas a medida e integraciones para negocios.">
+  <meta name="theme-color" content="#f7f5f0">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/hero.css">
+  <link rel="stylesheet" href="assets/css/projects.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
 <body>
-    <!-- Header y Navegación -->
-    <header>
-        <div class="container nav-container">
-            <a href="#" class="logo">
-                <div class="logo-container">
-                    <img src="5003581855999134543.jpg" alt="Compañía Informática Logo" class="logo-img">
-                    <span class="logo-text">DS Compañía Informática</span>
-                </div>
-            </a>
-            
-            <nav class="nav-links">
-                <a href="#servicios">Servicios</a>
-                <a href="#proyectos">Proyectos</a>
-                <a href="#sobre-mi">Sobre Mí</a>
-                <a href="#contacto">Contacto</a>
-                <a href="#blog">Blog</a>
-            </nav>
-            
-            <a href="#contacto" class="cta-button">Consulta Gratuita</a>
-            
-            <button class="mobile-menu-btn">
-                <i class="fas fa-bars"></i>
-            </button>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+  <header class="header">
+    <div class="wrap navigation">
+      <a class="signature" href="#inicio" aria-label="Christian Suñol, inicio"><img class="brand-avatar" src="assets/images/christian-sunol.png" width="44" height="44" alt=""><span class="signature-name">Christian Suñol<small>Backend Developer · IA</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-menu">Menú <span aria-hidden="true">☰</span></button>
+      <nav id="navigation-menu" class="nav-links" aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#sobre-mi">Sobre mí</a>
+        <a class="button button-small button-dark" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="affiliation"><span class="status-dot"></span> Desarrollador en <strong>FourBox</strong></div>
+        <h1>Software que convierte ideas en <em>soluciones.</em></h1>
+        <p>Diseño y desarrollo productos digitales para negocios: desde sitios web hasta aplicaciones y sistemas que simplifican su operación.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#proyectos">Explorar proyectos <span aria-hidden="true">↘</span></a>
+          <a class="button button-outline" href="#contacto">Cuéntame tu idea <span aria-hidden="true">↗</span></a>
         </div>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container hero-content">
-            <div class="hero-main">
-                <div class="hero-logo">
-                    <img src="5003581855999134543.jpg" alt="Compañía Informática Logo" class="hero-logo-img">
-                </div>
-                <h1>Automatizamos tus procesos con <span class="highlight">Inteligencia Artificial</span> a medida</h1>
-                <p class="hero-subtitle">Soluciones innovadoras y costo-eficientes para que tu empresa ahorre tiempo, reduzca costos y escale. Combinamos tecnología de punta con la agilidad de la nueva generación tecnológica.</p>
-                <div class="hero-buttons">
-                    <a href="#servicios" class="cta-button">Ver Soluciones</a>
-                    <a href="#contacto" class="secondary-button">Agendar Demo</a>
-                </div>
-            </div>
+        <a class="hero-github" href="https://github.com/chrissunol" target="_blank" rel="noopener">github.com/chrissunol <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-visual" aria-label="Ilustración conceptual de desarrollo de un producto digital">
+        <div class="visual-tag"><span></span> DISEÑO · DESARROLLO · ENTREGA</div>
+        <div class="window">
+          <div class="window-top">
+<div class="window-dots"><i></i><i></i><i></i></div><span>product.ts</span><span>⌘</span></div>
+          <div class="window-body">
+            <div class="editor-sidebar" aria-hidden="true"><span class="file-active">◇</span><span>◫</span><span>⌁</span><span>⚙</span></div>
+            <div class="code">
+<div><span class="code-num">01</span><span class="code-key">const</span> product = {</div>
+<div><span class="code-num">02</span> &nbsp; idea: <span class="code-string">'tu negocio'</span>,</div>
+<div><span class="code-num">03</span> &nbsp; design: <span class="code-string">'intuitivo'</span>,</div>
+<div><span class="code-num">04</span> &nbsp; stack: <span class="code-string">'escalable'</span>,</div>
+<div><span class="code-num">05</span> &nbsp; goal: <span class="code-string">'resolver'</span></div>
+<div><span class="code-num">06</span> };</div>
+<div class="code-gap"></div>
+<div><span class="code-num">07</span> <span class="code-key">await</span> build(product);<span class="cursor"></span></div></div>
+          </div>
+          <div class="window-status"><span>● TypeScript</span><span>UTF-8</span></div>
         </div>
+        <div class="product-preview">
+          <div class="preview-head">
+<div class="preview-symbol">✳</div>
+<div><b>Producto digital</b><small>De la idea a la realidad</small></div><span class="preview-check">✓</span></div>
+          <div class="preview-bars">
+<div><i></i><span>Experiencia de usuario</span></div>
+<div><i></i><span>Arquitectura</span></div>
+<div><i></i><span>Implementación</span></div></div>
+          <div class="preview-caption">Pensado para resolver problemas reales.</div>
+        </div>
+        <div class="visual-bottom"><span>FourBox<span class="gold">.</span></span><span>Software con propósito</span></div>
+      </div>
     </section>
-
-    <!-- Servicios -->
-    <section id="servicios" class="section">
-        <div class="container">
-            <h2 class="section-title">Nuestros Servicios</h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-robot"></i>
-                    </div>
-                    <h3>Chatbots & Asistentes Virtuales</h3>
-                    <p>Servicio al cliente 24/7, atención automatizada de consultas y soporte inteligente para mejorar la experiencia del usuario.</p>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-file-contract"></i>
-                    </div>
-                    <h3>Procesamiento de Documentos</h3>
-                    <p>Automatización en la lectura, clasificación y análisis de facturas, contratos y formularios con modelos de IA especializados.</p>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-project-diagram"></i>
-                    </div>
-                    <h3>Automatización de Flujos</h3>
-                    <p>Diseño e implementación de RPA (Robotic Process Automation) para tareas repetitivas en sistemas empresariales.</p>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>Análisis Predictivo</h3>
-                    <p>Modelos predictivos para ventas, inventario y comportamiento del cliente que te permiten anticipar tendencias.</p>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-cogs"></i>
-                    </div>
-                    <h3>Soluciones a Medida</h3>
-                    <p>Desarrollo de soluciones personalizadas de IA adaptadas a las necesidades específicas de tu negocio.</p>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <h3>Consultoría & Capacitación</h3>
-                    <p>Asesoramiento en implementación de IA y formación para que tu equipo aproveche al máximo las nuevas herramientas.</p>
-                </div>
-            </div>
-        </div>
+    <div class="stack-strip">
+<div class="wrap stack-inner"><span class="stack-label">Tecnologías con las que trabajo</span>
+<div class="stack-names"><span>Angular</span><span>TypeScript</span><span>Python</span><span>FastAPI</span><span>Flutter</span><span>Supabase</span></div></div></div>
+    <section id="proyectos" class="wrap section">
+      <div class="section-heading">
+<div>
+<p class="eyebrow">PORTAFOLIO</p>
+<h2>Trabajo seleccionado.</h2></div>
+<p>Soluciones que he desarrollado para distintos modelos de negocio.</p></div>
+      <div class="projects">
+        <article class="project project-featured">
+          <div class="project-image flow-art" aria-label="Ilustración conceptual de FlowStock">
+            <div class="art-label"><span>FlowStock</span><small>Gestión de inventario</small></div>
+            <div class="flow-screen">
+<div class="flow-header"><span class="flow-brand">F.</span><span>Resumen</span><span>☰</span></div>
+<div class="flow-body"><small>Inventario diario</small>
+<h3>Tu negocio, en orden.</h3>
+<div class="flow-metrics">
+<div><i></i><b>Productos</b><small>Catálogo</small></div>
+<div><i></i><b>Entradas</b><small>Movimientos</small></div></div>
+<div class="flow-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="flow-foot">Reportes · Cierre diario</div></div></div>
+            <div class="flow-card"><b>Movimiento registrado</b><small>Inventario actualizado</small><span class="flow-tick">✓</span></div>
+          </div>
+          <div class="project-info">
+<p class="project-type">APLICACIÓN MÓVIL</p>
+<h3>FlowStock</h3>
+<p>Control de inventarios, entradas de mercancía, cierres diarios y reportes de ventas y ganancias. Diseñado para funcionar incluso sin conexión.</p>
+<div class="tags"><span>Flutter</span><span>Dart</span><span>SQLite</span></div><a class="text-link" href="https://github.com/chrissunol/ControlInventario" target="_blank" rel="noopener">Ver repositorio <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project">
+          <div class="project-image real-art" aria-label="Ilustración conceptual del sitio Blue Havana Real Estate">
+            <div class="art-label"><span>Blue Havana</span><small>Real Estate</small></div>
+            <div class="real-browser">
+<div class="real-nav"><b>BLUE HAVANA</b><span>Propiedades &nbsp; Contacto</span></div>
+<div class="real-hero"><span>Encuentra tu lugar.</span>
+<div class="real-search">Buscar propiedades <b>→</b></div></div>
+<div class="real-list">
+<div>
+<div class="house h1"><span></span></div><i></i><small>Venta</small></div>
+<div>
+<div class="house h2"><span></span></div><i></i><small>Renta</small></div>
+<div>
+<div class="house h3"><span></span></div><i></i><small>Propiedad</small></div></div></div>
+          </div>
+          <div class="project-info">
+<p class="project-type">PLATAFORMA WEB</p>
+<h3>Blue Havana Real Estate</h3>
+<p>Plataforma inmobiliaria para consultar propiedades y gestionar publicaciones desde un panel administrativo.</p>
+<div class="tags"><span>Angular</span><span>FastAPI</span><span>Supabase</span></div><a class="text-link" href="https://github.com/chrissunol/Blue-Havana-RE" target="_blank" rel="noopener">Ver repositorio <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project">
+          <div class="project-image barber-art" aria-label="Ilustración conceptual de Barber Check-In">
+            <div class="art-label"><span>Barber Check-In</span><small>Experiencia de clientes</small></div>
+            <div class="barber-tablet">
+<div class="barber-mark">B<span>.</span></div>
+<h4>Welcome.</h4>
+<p>Check in for your visit.</p>
+<div class="mock-label">Phone number</div>
+<div class="mock-input"></div>
+<div class="mock-label">Appointment</div>
+<div class="mock-input"></div>
+<div class="mock-button">Check in →</div></div>
+            <div class="barber-badge"><span>✓</span><b>Checked in</b><small>Waiting for service</small></div>
+          </div>
+          <div class="project-info">
+<p class="project-type">SISTEMA DE GESTIÓN</p>
+<h3>Barber Check-In</h3>
+<p>Registro de clientes, identificación de visitas nuevas o recurrentes y gestión de ingresos con o sin cita.</p>
+<div class="tags"><span>Angular</span><span>FastAPI</span><span>Supabase</span></div><a class="text-link" href="https://github.com/chrissunol/barberia" target="_blank" rel="noopener">Ver repositorio <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+      <p class="visual-note">Las vistas de los proyectos son ilustraciones conceptuales.</p>
     </section>
-
-    <!-- Proyectos / Portafolio -->
-    <section id="proyectos" class="section bg-light">
-        <div class="container">
-            <h2 class="section-title">Proyectos Destacados</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-img">
-                        <i class="fas fa-comments"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Chatbot para E-commerce</h3>
-                        <p>Asistente virtual para tienda online que responde preguntas de productos, seguimiento de pedidos y recomendaciones personalizadas.</p>
-                        <p><strong>Tecnologías:</strong> Python, TensorFlow, API de WhatsApp</p>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-img">
-                        <i class="fas fa-receipt"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Automatización de Facturación</h3>
-                        <p>Sistema de procesamiento automático de facturas para PYME que redujo el tiempo de gestión en un 70%.</p>
-                        <p><strong>Tecnologías:</strong> OpenCV, Tesseract OCR, FastAPI</p>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-img">
-                        <i class="fas fa-warehouse"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Predicción de Inventario</h3>
-                        <p>Modelo predictivo para negocio retail que anticipa demanda estacional y optimiza niveles de stock.</p>
-                        <p><strong>Tecnologías:</strong> Scikit-learn, Pandas, Power BI</p>
-                    </div>
-                </div>
-            </div>
+    <section id="servicios" class="services-section">
+      <div class="wrap section">
+        <div class="section-heading">
+<div>
+<p class="eyebrow">SERVICIOS</p>
+<h2>Lo que puedo construir.</h2></div>
+<p>Desarrollo a medida según el objetivo, presupuesto y necesidades de cada proyecto.</p></div>
+        <div class="services-grid">
+          <article><span class="service-icon" aria-hidden="true">&lt;/&gt;</span>
+<h3>Desarrollo web</h3>
+<p>Sitios profesionales, portales y aplicaciones web adaptadas a tu marca y tus usuarios.</p></article>
+          <article><span class="service-icon" aria-hidden="true">▯</span>
+<h3>Aplicaciones móviles</h3>
+<p>Aplicaciones multiplataforma con interfaces claras y funcionalidades pensadas para el día a día.</p></article>
+          <article><span class="service-icon" aria-hidden="true">▦</span>
+<h3>Sistemas de gestión</h3>
+<p>Herramientas para administrar inventarios, clientes, procesos internos y datos del negocio.</p></article>
+          <article><span class="service-icon" aria-hidden="true">⌘</span>
+<h3>Integraciones y automatización</h3>
+<p>Conexión de APIs, bases de datos y flujos para reducir trabajo manual y mejorar procesos.</p></article>
         </div>
+      </div>
     </section>
-
-    <!-- Sobre Mí -->
-    <section id="sobre-mi" class="section">
-        <div class="container">
-            <h2 class="section-title">Sobre Mí</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <h2>Estudiante de Ingeniería Informática & Emprendedor en IA</h2>
-                    <p>Soy un estudiante de ingeniería informática apasionado por la Inteligencia Artificial y su aplicación práctica para resolver problemas reales de negocio.</p>
-                    <p>Creé <strong>Compañía Informática</strong> con el objetivo de ofrecer soluciones innovadoras y costo-eficientes que permitan a las empresas aprovechar el poder de la automatización con IA, independientemente de su tamaño o presupuesto.</p>
-                    <p>Mi enfoque combina el conocimiento técnico actualizado con un entendimiento profundo de las necesidades empresariales, ofreciendo soluciones ágiles y efectivas.</p>
-                    
-                    <div class="about-stats">
-                        <div class="stat">
-                            <div class="stat-value">15+</div>
-                            <div class="stat-label">Proyectos Completados</div>
-                        </div>
-                        <div class="stat">
-                            <div class="stat-value">100%</div>
-                            <div class="stat-label">Clientes Satisfechos</div>
-                        </div>
-                        <div class="stat">
-                            <div class="stat-value">24/7</div>
-                            <div class="stat-label">Soporte</div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="about-image">
-                    <div class="tech-display">
-                        <i class="fas fa-brain"></i>
-                        <h3>Tecnologías que domino</h3>
-                        <div class="tech-tags">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">TensorFlow</span>
-                            <span class="tech-tag">OpenAI API</span>
-                            <span class="tech-tag">RPA</span>
-                            <span class="tech-tag">SQL</span>
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">N8N</span>
-                            <span class="tech-tag">Go</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section id="sobre-mi" class="wrap section about">
+      <figure class="presentation-card">
+        <a href="assets/images/tarjeta-presentacion.png" target="_blank" rel="noopener" aria-label="Abrir tarjeta de presentación a tamaño completo">
+          <img src="assets/images/tarjeta-presentacion.png" width="1659" height="948" loading="lazy" alt="Tarjeta profesional de Christian Suñol, desarrollador Backend e IA en FourBox. WhatsApp +1 (346) 681 9764, Instagram @sunoldev y correo csunol73@icloud.com.">
+        </a>
+        <figcaption><a href="assets/images/tarjeta-presentacion.png" target="_blank" rel="noopener">Ver tarjeta en tamaño completo <span aria-hidden="true">↗</span></a></figcaption>
+      </figure>
+      <div class="about-copy">
+<p class="eyebrow">SOBRE MÍ</p>
+<h2>Tecnología que entiende al negocio.</h2>
+<p>Soy Christian Suñol, desarrollador backend y de inteligencia artificial en FourBox. Me interesa unir el desarrollo de productos digitales con las necesidades concretas de las personas y empresas que los utilizan.</p>
+<p>Mi trabajo abarca el diseño de interfaces, la implementación de sistemas y la conexión de sus componentes, con un enfoque práctico en la usabilidad y la evolución del producto.</p><a class="text-link" href="https://github.com/chrissunol" target="_blank" rel="noopener">Conoce mi trabajo en GitHub <span aria-hidden="true">↗</span></a></div>
     </section>
-
-    <!-- Contacto -->
-    <section id="contacto" class="contact-section">
-        <div class="container">
-            <h2 class="section-title">Contacto</h2>
-            <div class="contact-container">
-                <div class="contact-info">
-                    <h3>¿Listo para automatizar tu negocio?</h3>
-                    <p class="contact-description">Ofrezco una <strong>consulta inicial gratuita</strong> para analizar tus necesidades y proponer una solución personalizada.</p>
-                    
-                    <div class="advantages">
-                        <h4>Ventajas de trabajar conmigo:</h4>
-                        <ul>
-                            <li>Soluciones personalizadas y escalables</li>
-                            <li>Precios competitivos para estudiantes y PYMES</li>
-                            <li>Soporte continuo y seguimiento</li>
-                            <li>Tecnología de vanguardia con enfoque práctico</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="contact-details">
-                        <h4>Información de contacto:</h4>
-                        <p><i class="fas fa-envelope"></i> dsccompany@gmail.com</p>
-                        <p><i class="fas fa-phone"></i> +53 59366665</p>
-                        <p><i class="fas fa-map-marker-alt"></i> Disponible para proyectos remotos y presenciales en La Habana</p>
-                    </div>
-                </div>
-                
-                <div class="contact-form">
-                    <h3>Solicita tu consulta gratuita</h3>
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Nombre completo *</label>
-                            <input type="text" id="name" class="form-control" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="email">Email *</label>
-                            <input type="email" id="email" class="form-control" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="company">Empresa (opcional)</label>
-                            <input type="text" id="company" class="form-control">
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="service">Servicio de interés</label>
-                            <select id="service" class="form-control">
-                                <option value="">Selecciona una opción</option>
-                                <option value="chatbot">Chatbots & Asistentes Virtuales</option>
-                                <option value="documentos">Procesamiento de Documentos</option>
-                                <option value="rpa">Automatización de Flujos (RPA)</option>
-                                <option value="analisis">Análisis Predictivo</option>
-                                <option value="personalizado">Solución Personalizada</option>
-                                <option value="consultoria">Consultoría</option>
-                            </select>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="message">Describe brevemente tu proyecto o necesidad *</label>
-                            <textarea id="message" class="form-control" required></textarea>
-                        </div>
-                        
-                        <button type="submit" class="cta-button btn-submit">Enviar Solicitud</button>
-                    </form>
-                </div>
-            </div>
-        </div>
+    <section id="contacto" class="wrap">
+      <div class="contact">
+<div>
+<p class="eyebrow">CONTACTO</p>
+<h2>Construyamos algo<br> que valga la pena.</h2>
+<p>¿Tienes una idea, un proyecto o un proceso que quieras mejorar? Conversemos.</p></div>
+<div class="contact-actions"><a class="button button-gold" href="https://wa.me/13466819764" target="_blank" rel="noopener">Escríbeme por WhatsApp <span aria-hidden="true">↗</span></a><a class="button button-contact-outline" href="mailto:csunol73@icloud.com">Enviar un correo <span aria-hidden="true">↗</span></a><a class="button button-contact-outline" href="https://www.instagram.com/sunoldev/" target="_blank" rel="noopener">@sunoldev <span aria-hidden="true">↗</span></a></div></div>
     </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-about">
-                    <div class="footer-logo-container">
-                        <img src="5003581855999134543.jpg" alt="Compañía Informática Logo" class="footer-logo-img">
-                        <span class="footer-logo-text">Compañía Informática</span>
-                    </div>
-                    <p>Soluciones de automatización con Inteligencia Artificial para empresas que buscan innovar, optimizar procesos y crecer de manera sostenible.</p>
-                    <div class="social-icons">
-                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-github"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-                
-                <div class="footer-links">
-                    <h3>Enlaces Rápidos</h3>
-                    <ul>
-                        <li><a href="#servicios">Servicios</a></li>
-                        <li><a href="#proyectos">Proyectos</a></li>
-                        <li><a href="#sobre-mi">Sobre Mí</a></li>
-                        <li><a href="#contacto">Contacto</a></li>
-                        <li><a href="#blog">Blog</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-contact">
-                    <h3>Contacto</h3>
-                    <p><i class="fas fa-envelope"></i> dsccompany@gmail.com</p>
-                    <p><i class="fas fa-phone"></i> +53 59366665</p>
-                    <p><i class="fas fa-map-marker-alt"></i> Proyectos en toda La Habana</p>
-                </div>
-            </div>
-            
-            <div class="copyright">
-                <p>&copy; <span id="currentYear"></span> Compañía Informática. Todos los derechos reservados.</p>
-                <p>Estudiante de Ingeniería Informática especializado en soluciones de IA.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Blog Section (hidden by default, can be toggled) -->
-    <section id="blog" class="section" style="display: none;">
-        <div class="container">
-            <h2 class="section-title">Blog</h2>
-            <div class="blog-posts">
-                <!-- Los posts del blog se cargarán aquí dinámicamente -->
-            </div>
-        </div>
-    </section>
-
-    <script src="script.js"></script>
+  </main>
+  <footer class="footer wrap"><a class="signature" href="#inicio"><img class="brand-avatar" src="assets/images/christian-sunol.png" width="44" height="44" alt=""><span class="signature-name">Christian Suñol<small>Desarrollador en FourBox</small></span></a>
+<p>© <span id="year">2026</span> Christian Suñol.</p><a class="text-link" href="https://github.com/chrissunol" target="_blank" rel="noopener">GitHub ↗</a></footer>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
