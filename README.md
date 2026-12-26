@@ -1,7 +1,7 @@
 # Christian Suñol — Portafolio personal
 
 Web estática de una sola página para presentar los servicios, proyectos y perfil
-profesional de Christian Suñol, desarrollador de FourBox.
+profesional de Christian Suñol bajo su marca personal SunolDev, vinculado a FourBox.
 
 ## Estructura
 
